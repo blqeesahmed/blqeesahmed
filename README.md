@@ -48,12 +48,16 @@ UI state lives in **Bloc/Cubit**. All networking goes through one shared **Dio**
 
 ```mermaid
 flowchart TD
-    UI["Presentation<br/>Pages · Widgets · Bloc/Cubit"] --> UC["Domain<br/>Entities · Use cases · Repository contracts"]
-    UC --> REPO["Data<br/>Repository implementations"]
+    UI["Presentation<br/>UI · Bloc/Cubit"] --> UC["Domain<br/>Entities · Use cases"]
+    UC --> REPO["Data<br/>Repositories"]
     REPO --> API["Remote<br/>Dio · REST · Socket.IO"]
     REPO --> DB["Local<br/>Hive"]
-    API -. "errors mapped to typed failures" .-> REPO
-    REPO -. "Success or Failure" .-> UI
+    API -. "typed failures" .-> REPO
+    REPO -. "Success / Failure" .-> UI
+    classDef layer fill:#0d1117,stroke:#02569B,stroke-width:2px,color:#e6edf3
+    classDef io fill:#02569B,stroke:#54C5F8,stroke-width:2px,color:#ffffff
+    class UI,UC,REPO layer
+    class API,DB io
 ```
 
 ```text
