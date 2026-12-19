@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="What I ship: Flutter apps on Google Play and the App Store, native Android with Kotlin, Moyasar payments and in-app wallet, real-time chat with Socket.IO, GPS attendance and live driver tracking, push notifications and offline storage">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#02569B"/>
+      <stop offset="1" stop-color="#54C5F8"/>
+    </linearGradient>
+    <style>
+      .tile { fill: #0d1117; stroke: #30363d; stroke-width: 2; }
+      .t { font: 700 30px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e6edf3; }
+      .s { font: 400 23px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .ic { fill: none; stroke: #54C5F8; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .icf { fill: #02569B; }
+    </style>
+  </defs>
+
+  <!-- row 1 -->
+  <g transform="translate(0 0)">
+    <rect class="tile" x="1" y="1" width="438" height="168" rx="14"/>
+    <rect x="1" y="1" width="6" height="168" rx="3" fill="url(#edge)"/>
+    <circle class="icf" cx="56" cy="58" r="28"/>
+    <rect class="ic" x="46" y="40" width="20" height="36" rx="4"/><path class="ic" d="M53 70h6"/>
+    <text class="t" x="100" y="68">Cross-platform</text>
+    <text class="s" x="32" y="118">Flutter apps live on</text>
+    <text class="s" x="32" y="148">Google Play and the App Store</text>
+  </g>
+  <g transform="translate(460 0)">
+    <rect class="tile" x="1" y="1" width="438" height="168" rx="14"/>
+    <rect x="1" y="1" width="6" height="168" rx="3" fill="url(#edge)"/>
+    <circle class="icf" cx="56" cy="58" r="28"/>
+    <path class="ic" d="M50 46l-10 12 10 12M62 46l10 12-10 12"/>
+    <text class="t" x="100" y="68">Native Android</text>
+    <text class="s" x="32" y="118">Android SDK and Kotlin</text>
+    <text class="s" x="32" y="148">alongside Flutter</text>
+  </g>
+
+  <!-- row 2 -->
+  <g transform="translate(0 185)">
+    <rect class="tile" x="1" y="1" width="438" height="168" rx="14"/>
+    <rect x="1" y="1" width="6" height="168" rx="3" fill="url(#edge)"/>
+    <circle class="icf" cx="56" cy="58" r="28"/>
+    <rect class="ic" x="38" y="45" width="36" height="26" rx="4"/><path class="ic" d="M38 53h36M44 64h10"/>
+    <text class="t" x="100" y="68">Payments</text>
+    <text class="s" x="32" y="118">Moyasar payment gateway</text>
+    <text class="s" x="32" y="148">and an in-app wallet</text>
+  </g>
+  <g transform="translate(460 185)">
+    <rect class="tile" x="1" y="1" width="438" height="168" rx="14"/>
+    <rect x="1" y="1" width="6" height="168" rx="3" fill="url(#edge)"/>
+    <circle class="icf" cx="56" cy="58" r="28"/>
+    <path class="ic" d="M40 46h32a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H54l-8 7v-7h-6a4 4 0 0 1-4-4V50a4 4 0 0 1 4-4z"/>
+    <text class="t" x="100" y="68">Real-time</text>
+    <text class="s" x="32" y="118">In-app chat and live updates</text>
+    <text class="s" x="32" y="148">with Socket.IO</text>
+  </g>
+
+  <!-- row 3 -->
+  <g transform="translate(0 370)">
+    <rect class="tile" x="1" y="1" width="438" height="168" rx="14"/>
+    <rect x="1" y="1" width="6" height="168" rx="3" fill="url(#edge)"/>
+    <circle class="icf" cx="56" cy="58" r="28"/>
+    <path class="ic" d="M56 78s-13-13-13-22a13 13 0 0 1 26 0c0 9-13 22-13 22z"/><circle class="ic" cx="56" cy="56" r="4"/>
+    <text class="t" x="100" y="68">Location</text>
+    <text class="s" x="32" y="118">GPS attendance with selfie</text>
+    <text class="s" x="32" y="148">check, live driver tracking</text>
+  </g>
+  <g transform="translate(460 370)">
+    <rect class="tile" x="1" y="1" width="438" height="168" rx="14"/>
+    <rect x="1" y="1" width="6" height="168" rx="3" fill="url(#edge)"/>
+    <circle class="icf" cx="56" cy="58" r="28"/>
+    <path class="ic" d="M44 68V56a12 12 0 0 1 24 0v12l4 4H40zM52 76a4 4 0 0 0 8 0"/>
+    <text class="t" x="100" y="68">Push &amp; offline</text>
+    <text class="s" x="32" y="118">Firebase Cloud Messaging,</text>
+    <text class="s" x="32" y="148">Hive local storage</text>
+  </g>
+</svg>
